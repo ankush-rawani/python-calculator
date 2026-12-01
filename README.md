@@ -42,25 +42,25 @@ Option **11** exits the program.
 
 ### Using Python IDLE
 
-1.  Save the Python code in a file named `calculator.py`.
-2.  Open `calculator.py` in Python IDLE.
+1.  Save the Python code in a file named `Calculator.py`.
+2.  Open `Calculator.py` in Python IDLE.
 3.  Select **Run → Run Module**, or press **F5**.
 4.  Choose an operation from the menu and follow the prompts.
 
 ### Using a terminal or command prompt
 
-1.  Open a terminal in the folder containing `calculator.py`.
+1.  Open a terminal in the folder containing `Calculator.py`.
 
 2.  Run:
 
     ``` bash
-    python calculator.py
+    python Calculator.py
     ```
 
     On Windows, if the `python` command is not available, try:
 
     ``` bash
-    py calculator.py
+    py Calculator.py
     ```
 
 ## Example
